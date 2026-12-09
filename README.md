@@ -1,4 +1,5 @@
 # dg
+<<<<<<< HEAD
 
 Terminalden çalışan MediaFire benzeri dosya paylaşım servisi.
 Sunucu: FastAPI (Render) · Depolama/DB: Supabase · İstemci: `dg` (Linux)
@@ -32,3 +33,6 @@ dg rm KOD             # sil
 
 Not: Render free plan 15 dk boşta kalınca uyur, ilk istek ~30 sn sürebilir.
 İndirme için API anahtarı gerekmez, yüklemek için gerekir.
+=======
+"dg" is mediafire copy ( not )
+>>>>>>> 68b37d989898bb84b8b4a4b1f7828ab60248f6cc
